@@ -8,7 +8,7 @@
   Interested in NLP, Computer Vision, and practical ML deployment.
 </p>
 
-<p align="center">
+<!-- <p align="center">
   <a href="mailto:btram.dang186@gmail.com">
     <img src="https://img.shields.io/badge/Email-btram.dang186%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
@@ -18,7 +18,7 @@
   <a href="https://github.com/jj4002">
     <img src="https://img.shields.io/badge/GitHub-jj4002-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-</p>
+</p> -->
 
 ## Tech Stack
 
